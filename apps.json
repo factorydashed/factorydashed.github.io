@@ -764,6 +764,26 @@
      "Every two weeks works for most couples. You can pick weekly, monthly or every few days."
     ]
    ]
+  },
+  {
+   "slug": "travel-ed",
+   "name": "travel",
+   "hidden": true,
+   "brand": {
+    "stripe": "#22D3EE",
+    "display": "geist",
+    "texture": false,
+    "bg": "#101013",
+    "fg": "#F3F1EA",
+    "mut": "#B1AFA6",
+    "pillBg": "#22D3EE",
+    "pillFg": "#16161A",
+    "storeBg": "#22D3EE",
+    "storeFg": "#16161A",
+    "storeStyle": "round"
+   },
+   "groups": [],
+   "themes": []
   }
  ]
 }
