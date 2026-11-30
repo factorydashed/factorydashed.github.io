@@ -273,7 +273,9 @@ def app_page(a, i):
 
 OPEN_CSP = "default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"
 PLAY_CERTS = [
-    "FC:02:31:0C:A8:E1:BC:47:59:B1:77:30:D5:A8:CE:73:22:5B:A4:57:71:00:2F:98:FE:B5:CB:5D:6E:CE:9A:88",  # Play app signing key
+    "20:61:C4:45:0F:3D:ED:0E:AE:E8:AA:05:81:9E:24:40:A0:FE:4F:C0:7F:C7:F2:D6:1A:04:30:88:DD:9C:36:68",  # Play app signing key, upgraded
+    "F8:2C:FF:F7:6D:1E:E6:D5:14:6D:29:4A:27:31:8F:67:3D:43:33:02:8E:43:A6:2D:8D:62:EC:90:58:F9:24:AC",  # Play post-quantum key
+    "FC:02:31:0C:A8:E1:BC:47:59:B1:77:30:D5:A8:CE:73:22:5B:A4:57:71:00:2F:98:FE:B5:CB:5D:6E:CE:9A:88",  # Play previous key, older installs
     "E2:E5:A8:C6:DC:85:99:82:43:91:25:5C:37:EC:52:B6:7B:09:33:FE:D7:70:24:95:69:C8:35:27:38:02:99:47",  # debug key, public
 ]
 
